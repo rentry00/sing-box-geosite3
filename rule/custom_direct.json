@@ -2,7 +2,11 @@
   "rules": [
     {
       "domain": [
+        "api-game-eastasia.muvluv-girls-garden.com",
+        "api-game.muvluv-girls-garden.com",
         "asmrconnecting.xyz",
+        "assets-eastasia.muvluv-girls-garden.com",
+        "assets.muvluv-girls-garden.com",
         "blhxstatic.yo-star.com",
         "dcg.microsoft.com",
         "dl.google.com",
@@ -25,7 +29,6 @@
         "cloudapp.azure.com",
         "cloudapp.net",
         "grtsports.com",
-        "kotobank.jp",
         "mistakey.top",
         "msftconnecttest.com",
         "msftncsi.com",
