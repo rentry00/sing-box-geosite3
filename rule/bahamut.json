@@ -1,14 +1,16 @@
 {
   "rules": [
     {
+      "domain": [
+        "gamer-cds.cdn.hinet.net",
+        "gamer2-cds.cdn.hinet.net"
+      ]
+    },
+    {
       "domain_suffix": [
         "bahamut.akamaized.net",
         "bahamut.com.tw",
-        "digicert.com",
-        "gamer.com.tw",
-        "gvt1.com",
-        "hinet.net",
-        "viblast.com"
+        "gamer.com.tw"
       ]
     }
   ],

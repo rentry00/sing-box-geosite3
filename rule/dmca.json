@@ -79,7 +79,6 @@
         "tracker.opentorrent.top",
         "tracker.orsvarn.com",
         "tracker.picotorrent.one",
-        "tracker.plx.im",
         "tracker.privateseedbox.xyz",
         "tracker.segso.net",
         "tracker.sharebro.in",
@@ -107,14 +106,9 @@
     {
       "domain_keyword": [
         "announce",
-        "aria2",
         "chdbits",
         "m-team",
-        "thunder",
-        "torrent",
-        "xlliveud",
-        "xunlei",
-        "yunpan"
+        "torrent"
       ]
     },
     {
@@ -331,7 +325,6 @@
         "dxdhd.com",
         "eastgame.org",
         "eddie4.nl",
-        "edgev.duckdns.org",
         "edu.uifr.ru",
         "ehtracker.org",
         "eliastre100.fr",
@@ -918,6 +911,7 @@
         "tracker.pirateparty.gr",
         "tracker.piratepublic.com",
         "tracker.playground.ru",
+        "tracker.plx.im",
         "tracker.pmman.tech",
         "tracker.pomf.se",
         "tracker.port443.xyz",
@@ -1044,6 +1038,7 @@
         "ultrahd.net",
         "unhide-torrents.org",
         "unlimitz.com",
+        "v2.iperson.xyz",
         "valakas.rollo.dnsabr.com",
         "vibe.community",
         "video.blender.org",

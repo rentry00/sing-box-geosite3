@@ -1,8 +1,8 @@
 {
   "rules": [
     {
-      "domain_keyword": [
-        "paypal"
+      "domain": [
+        "venmo.s3.amazonaws.com"
       ]
     },
     {
@@ -117,7 +117,6 @@
         "paypal-marketing.com",
         "paypal-media.com",
         "paypal-merchantloyalty.com",
-        "paypal-mktg.com",
         "paypal-mobilemoney.com",
         "paypal-network.org",
         "paypal-notice.com",
@@ -240,7 +239,6 @@
         "venmo.info",
         "venmo.net",
         "venmo.org",
-        "venmo.s3.amazonaws.com",
         "webmoneyinfo.com",
         "wiremoneytoirelandwithxoomeasierandcheaper.com",
         "www-paypal.info",

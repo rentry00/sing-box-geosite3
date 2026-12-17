@@ -2,12 +2,10 @@
   "rules": [
     {
       "domain": [
-        "api-glb-sea.smoot.apple.com",
         "apple-relay.apple.com",
         "apple-relay.cloudflare.com",
         "apple-relay.fastly-edge.com",
         "apple.comscoreresearch.com",
-        "books.itunes.apple.com",
         "cdn.apple-cloudkit.com",
         "cp4.cloudflare.com",
         "cvws.icloud-content.com",
@@ -17,9 +15,7 @@
         "docs-assets.developer.apple.com",
         "gspe1-ssl.ls.apple.com",
         "hls-svod.itunes.apple.com",
-        "itunes.apple.com",
         "js-cdn.music.apple.com",
-        "lookup-api.apple.com",
         "mask-api.icloud.com",
         "mask-h2.icloud.com",
         "mask.icloud.com",
@@ -39,12 +35,9 @@
       "domain_suffix": [
         "apple-dns.net",
         "apple.news",
-        "apps.apple.com",
-        "appsto.re",
         "audio-ssl.itunes.apple.com",
         "blobstore.apple.com",
         "cdn-apple.com",
-        "digicert.com",
         "hls-amt.itunes.apple.com",
         "hls.itunes.apple.com",
         "ocsp.apple.com",
